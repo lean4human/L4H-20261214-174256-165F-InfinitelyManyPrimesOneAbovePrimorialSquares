@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "The empty product gives two at zero. One factor gives five and two give thirty seven, all included.",
+      "clause": "source-claim",
+      "conclusion": "Each factor appended to the positive product exceeds one. The resulting strict increase rules out infinitely many repetitions of a single prime.",
+      "definitions": "The finite range starts at zero. Enumerating primes at these indices and then squaring their product reproduces the defining sequence.",
+      "dependencies": "Natural prime enumeration is total since there are infinitely many primes. Finite ranges, products and infinitude of sets supply the remaining notions.",
+      "hypotheses": "Only the index domain and primality of the entire term are tested. There is no extra congruence or squarefreeness restriction.",
+      "nonvacuity": "The first three indices pass the primality test while the next gives nine hundred and one, divisible by seventeen.",
+      "quantifiers": "All natural indices are eligible. Infinitude of the set rules out every finite cutoff on successful indices.",
+      "scope_and_credit": "The open question on line eight is credited to the sequence author. The later square divisor calculation resolves the separate question on line seven.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "ee1992f697dea81691b96471d4afc6368486ee1faf27a99a892b8617dbab9ce1",
+  "repository": "lean4human/L4H-20261214-174256-165F-InfinitelyManyPrimesOneAbovePrimorialSquares",
+  "reviewer_operation": "site-review-11Mth03wnhHJOBboNj3iuFub3H00E3d16CleNEl0n_A",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "Lines five and eight with the offset on line thirty three ask about primality within this specific sequence. The index formula gives the empty product at zero and multiplies by one new prime at every step. Strict increase makes infinitude by index equivalent to infinitude of distinct prime values. The original question is unchanged in both languages.",
+  "source_digest": "e974c64887ee0d15733633fa7f803428bbc0ccefc201e43a48cbe2d40111fafc",
+  "target_id": "proposition"
+}

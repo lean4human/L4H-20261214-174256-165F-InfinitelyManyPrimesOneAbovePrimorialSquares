@@ -12,18 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "open-question",
-      "state": "preparing",
-      "target_digest": "6116f68df2fb4d474d6c974392268c16009852ca74edf642983ea4b03563289c",
-      "source": {
-        "revision": "31efc95ee667077885d28904b3de7b36386c8896",
-        "path": "README.md",
-        "sha256": "e974c64887ee0d15733633fa7f803428bbc0ccefc201e43a48cbe2d40111fafc",
-        "authors": [
-          "John M. Campbell"
-        ],
-        "locator": "Prime infinitude question, line 8",
-        "prior_credit": "John M. Campbell contributed this question to the sequence introduced by John M. Campbell."
-      },
       "reading": {
         "en": {
           "statement": "Are there infinitely many primes among the numbers obtained by adding one to the square of the product of the first n primes, as n ranges over the nonnegative integers?",
@@ -35,7 +23,43 @@
           "title": "素数连乘积平方加一的素数无穷性",
           "value": "每一项出现新素因子并不能保证该项本身是素数。此题要求有无穷多个素数项。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "The empty product gives two. The next two values are five and thirty seven.",
+        "correspondence": {
+          "conclusion": "Are there infinitely many primes among the numbers obtained by adding one to the square of the product of the first n primes, as n ranges over the nonnegative integers?",
+          "correspondence": "Infinitude of a set of indices exactly captures the question since primorials strictly increase and are positive.",
+          "definitions": "For each nonnegative integer n, take the product of the first n primes, square it and add one. The empty product is one.",
+          "hypotheses": "For each nonnegative integer n, take the product of the first n primes, square it and add one. The empty product is one.",
+          "reviewer": "site-review-11Mth03wnhHJOBboNj3iuFub3H00E3d16CleNEl0n_A",
+          "scope": "Prime infinitude question, line 8",
+          "source_statement": "It is unknown whether or not there exist infinitely many primes in this sequence."
+        },
+        "dependencies": "Mathlib natural prime enumeration and finite products.",
+        "domains": "Natural number indices with zero designating the empty product. Prime enumeration starts with two.",
+        "evidence": {
+          "audit_sha256": "29fad92a347d7d8273d0129133d6cb88d034294dd24634b9d6072f35d7de3a57",
+          "owner_pull_request": 1,
+          "proposal_sha256": "ee1992f697dea81691b96471d4afc6368486ee1faf27a99a892b8617dbab9ce1"
+        },
+        "nonvacuity": "The products exist at all natural indices. The first four values are two, five, thirty seven and nine hundred and one.",
+        "preparer": "site-publication-31efc95ee667077885d28904b3de7b36386c8896",
+        "reviewer": "site-review-11Mth03wnhHJOBboNj3iuFub3H00E3d16CleNEl0n_A",
+        "source_sha256": "e974c64887ee0d15733633fa7f803428bbc0ccefc201e43a48cbe2d40111fafc",
+        "target_digest": "6116f68df2fb4d474d6c974392268c16009852ca74edf642983ea4b03563289c"
+      },
+      "source": {
+        "authors": [
+          "John M. Campbell"
+        ],
+        "locator": "Prime infinitude question, line 8",
+        "path": "README.md",
+        "prior_credit": "John M. Campbell contributed this question to the sequence introduced by John M. Campbell.",
+        "revision": "31efc95ee667077885d28904b3de7b36386c8896",
+        "sha256": "e974c64887ee0d15733633fa7f803428bbc0ccefc201e43a48cbe2d40111fafc"
+      },
+      "state": "ready",
+      "target_digest": "6116f68df2fb4d474d6c974392268c16009852ca74edf642983ea4b03563289c"
     }
   }
 }
