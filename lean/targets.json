@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261214-174256-165F-InfinitelyManyPrimesOneAbovePrimorialSquares",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "6116f68df2fb4d474d6c974392268c16009852ca74edf642983ea4b03563289c",
+      "source": {
+        "revision": "31efc95ee667077885d28904b3de7b36386c8896",
+        "path": "README.md",
+        "sha256": "e974c64887ee0d15733633fa7f803428bbc0ccefc201e43a48cbe2d40111fafc",
+        "authors": [
+          "John M. Campbell"
+        ],
+        "locator": "Prime infinitude question, line 8",
+        "prior_credit": "John M. Campbell contributed this question to the sequence introduced by John M. Campbell."
+      },
+      "reading": {
+        "en": {
+          "statement": "Are there infinitely many primes among the numbers obtained by adding one to the square of the product of the first n primes, as n ranges over the nonnegative integers?",
+          "title": "Infinitely many primes one above a squared primorial",
+          "value": "The question concerns prime terms themselves. A new prime divisor of each term would not establish this."
+        },
+        "zh": {
+          "statement": "前 n 个素数的乘积的平方加一为素数的非负整数 n 是否有无穷多个？",
+          "title": "素数连乘积平方加一的素数无穷性",
+          "value": "每一项出现新素因子并不能保证该项本身是素数。此题要求有无穷多个素数项。"
+        }
+      }
+    }
+  }
 }
